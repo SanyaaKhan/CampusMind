@@ -2,7 +2,7 @@
 
 An exam coach built on a student's own course material, with the professor in the loop.
 
-I built CampusMind with my teammate Owes Mehboob ([Owes-UX](https://github.com/Owes-UX)) for the AI on Campus challenge at Student Tech Clash 2026, organised by Reply in Rome on 14 November 2026. This is my copy of the team project; the original is [Owes-UX/campusmind](https://github.com/Owes-UX/campusmind). We used AI coding assistants while building it.
+I built CampusMind with my teammate Owes Mehboob for the AI on Campus challenge at Student Tech Clash 2026, organised by Reply in Rome on 14 November 2026. We used AI coding assistants while building it.
 
 Team: Sanya Khan and Owes Mehboob.
 
